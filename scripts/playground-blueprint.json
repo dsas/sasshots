@@ -1,0 +1,24 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/wp-admin/",
+  "steps": [
+    {
+      "step": "defineWpConfigConsts",
+      "consts": {
+        "WP_ENVIRONMENT_TYPE": "local"
+      }
+    },
+    {
+      "step": "wp-cli",
+      "command": "wp term create post_tag Beach"
+    },
+    {
+      "step": "wp-cli",
+      "command": "wp term create post_tag Family"
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require_once '/wordpress/wp-load.php'; $user = get_user_by('login', 'admin'); $created = WP_Application_Passwords::create_new_application_password($user->ID, array('name' => 'sasshots')); if (is_wp_error($created)) { throw new Exception($created->get_error_message()); } file_put_contents('/tmp/sasshots-app-password', $created[0]); file_put_contents('/tmp/sasshots-env', wp_get_environment_type());"
+    }
+  ]
+}

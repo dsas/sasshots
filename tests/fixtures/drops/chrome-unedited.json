@@ -1,0 +1,46 @@
+{
+  "label": "chrome-unedited",
+  "types": [
+    "text/uri-list",
+    "text/html",
+    "chromium/x-drag-id",
+    "Files"
+  ],
+  "data": {
+    "text/uri-list": "https://photos.fife.usercontent.google.com/pw/FAKE_TOKEN_UNEDITED=w1644-h1558-s-no-gm?authuser=0",
+    "text/html": "<meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\"><img jsname=\"uLHQEd\" class=\"BiCYpc\" src=\"https://photos.fife.usercontent.google.com/pw/FAKE_TOKEN_UNEDITED=w1644-h1558-s-no-gm?authuser=0\" width=\"662\" height=\"628\" aria-label=\"Photo – Landscape – 12 Oct 2026, 10:53:17\">",
+    "chromium/x-drag-id": "FAKEDRAGID0000000000000000000000",
+    "Files": ""
+  },
+  "items": [
+    {
+      "kind": "string",
+      "type": "text/uri-list"
+    },
+    {
+      "kind": "string",
+      "type": "text/html"
+    },
+    {
+      "kind": "file",
+      "type": "image/jpeg"
+    },
+    {
+      "kind": "string",
+      "type": "chromium/x-drag-id"
+    }
+  ],
+  "files": [
+    {
+      "name": "IMG20261012105317.jpg",
+      "type": "image/jpeg",
+      "size": 354633
+    }
+  ],
+  "expected": [
+    {
+      "kind": "file",
+      "name": "IMG20261012105317.jpg"
+    }
+  ]
+}

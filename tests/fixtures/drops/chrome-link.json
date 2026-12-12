@@ -1,0 +1,40 @@
+{
+  "label": "chrome-random-webpage",
+  "types": [
+    "text/plain",
+    "text/uri-list",
+    "text/html",
+    "chromium/x-drag-id"
+  ],
+  "data": {
+    "text/plain": "https://www.bbc.co.uk/news/articles/c39wz740e0nyo",
+    "text/uri-list": "https://www.bbc.co.uk/news/articles/c39wz740e0nyo",
+    "text/html": "<meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\"><a href=\"https://www.bbc.co.uk/news/articles/c39wz740e0nyo\" class=\"ssrcss-1exeit3-PromoLink exn3ah94\"><span role=\"text\"><p class=\"ssrcss-6bmydz-PromoHeadline exn3ah99\"><span aria-hidden=\"false\">Example headline</span></p></span></a>",
+    "chromium/x-drag-id": "FAKEDRAGID0000000000000000000001"
+  },
+  "items": [
+    {
+      "kind": "string",
+      "type": "text/plain"
+    },
+    {
+      "kind": "string",
+      "type": "text/uri-list"
+    },
+    {
+      "kind": "string",
+      "type": "text/html"
+    },
+    {
+      "kind": "string",
+      "type": "chromium/x-drag-id"
+    }
+  ],
+  "files": [],
+  "expected": [
+    {
+      "kind": "rejected",
+      "reason": "not-image"
+    }
+  ]
+}
